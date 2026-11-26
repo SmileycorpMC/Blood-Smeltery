@@ -1,10 +1,12 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/blood-smeltery",
   "1.20.1": {
-	"1.2.1": "port to 1.20.1"
+	"1.2.1": "port to 1.20.1",
+	"1.2.1a": "fixed bloodstained trait repairing even if there isn't enough LP in the soul network and repairing past full on higher levels",
+	"1.2.1b": "fixed crash on servers caused by missing class"
   },
   "promos": {
-    "1.20.1-latest": "1.20.1",
-    "1.20.1-recommended": "1.20.1"
+    "1.20.1-latest": "1.2.1b",
+    "1.20.1-recommended": "1.2.1b"
   }
 }
