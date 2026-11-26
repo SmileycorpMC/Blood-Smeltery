@@ -1,5 +1,6 @@
 package net.smileycorp.bloodsmeltery.common.modifiers.upgrade;
 
+import com.google.common.collect.Lists;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
@@ -27,7 +28,6 @@ import net.minecraftforge.fluids.FluidStack;
 import net.smileycorp.bloodsmeltery.common.BloodSmelteryConfig;
 import net.smileycorp.bloodsmeltery.common.Constants;
 import net.smileycorp.bloodsmeltery.common.will.DemonWillUtils;
-import org.apache.commons.compress.utils.Lists;
 import slimeknights.mantle.client.TooltipKey;
 import slimeknights.tconstruct.library.modifiers.Modifier;
 import slimeknights.tconstruct.library.modifiers.ModifierEntry;
